@@ -11,14 +11,14 @@ export const projectCards = [
     category: "tourism website",
     text: "A website dedicated to exploring Kariba.",
     url: "https://explore-kariba-2.onrender.com",
-    image: null,
+    image: "/projects/explore-kariba.webp",
   },
   {
     title: "Smart Clinic Management",
     category: "clinic management application",
     text: "A web application for clinic management.",
     url: "https://smart-clinic-management-l28k.vercel.app/",
-    image: null,
+    image: "/projects/smart-clinic.webp",
   },
   {
     title: "Natasha's Portfolio",
