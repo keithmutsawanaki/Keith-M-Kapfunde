@@ -1,11 +1,25 @@
 export const stats = [
   { value: "2026", label: "started building" },
-  { value: "6+", label: "projects shipped" },
+  { value: "8+", label: "projects shipped" },
   { value: "Full", label: "stack capable" },
   { value: "∞", label: "still learning" },
 ];
 
 export const projectCards = [
+  {
+    title: "Explore Kariba",
+    category: "tourism website",
+    text: "A website dedicated to exploring Kariba.",
+    url: "https://explore-kariba-2.onrender.com",
+    image: null,
+  },
+  {
+    title: "Smart Clinic Management",
+    category: "clinic management application",
+    text: "A web application for clinic management.",
+    url: "https://smart-clinic-management-l28k.vercel.app/",
+    image: null,
+  },
   {
     title: "Natasha's Portfolio",
     category: "frontend + digital marketing",
